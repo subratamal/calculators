@@ -1,0 +1,25 @@
+{
+  "name": "@workspace/calculator-core",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./financial": "./src/financial/index.ts",
+    "./investment": "./src/investment/index.ts",
+    "./tax": "./src/tax/index.ts",
+    "./utility": "./src/utility/index.ts"
+  },
+  "scripts": {
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src/",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@workspace/eslint-config": "workspace:*",
+    "@workspace/typescript-config": "workspace:*",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}
